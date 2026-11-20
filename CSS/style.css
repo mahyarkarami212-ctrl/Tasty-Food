@@ -1,0 +1,1116 @@
+/* ==================================================
+   GENERAL
+================================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+}
+
+/* ==================================================
+   DARK-MODE
+================================================== */
+
+.Light-mode{
+    background-color: white;
+    color: black;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+.dark-mode {
+    background-color: #333;
+    color: white;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+
+/* ==================================================
+   HEADER / NAVBAR
+================================================== */
+
+.dark-mode nav {
+    background-color: #333;
+    color: white;
+}
+
+body > nav {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 10px 5%; 
+    background-color: #fff;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center; 
+    gap: 20px; 
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    display: block;
+    border-radius: 50%;
+}
+
+#dark-mode-btn {
+    background-color: #2c3e50; 
+    color: white;           
+    padding: 10px;         
+    border-radius: 20px;    
+    border: none;          
+    cursor: pointer; 
+}
+
+.nav-right ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.dark-mode nav ul li a {
+    color: white !important; 
+    text-decoration: none; 
+}
+
+.nav-right ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+
+
+/* ==================================================
+   HERO SECTION
+================================================== */
+
+.big-part {
+    position: relative;
+    overflow: hidden;
+    height: 400px;
+    margin-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: center;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.big-part::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../images/pizza-food.jfif");
+    background-size: cover;
+    background-position: center;
+    filter: blur(7px);
+    transform: scale(1.05);
+}
+
+.big-part h1,
+.big-part p,
+.big-part a {
+    position: relative;
+    z-index: 1;
+}
+
+.big-part h1 {
+    color: white;
+}
+
+.big-part p {
+    color: white;
+}
+
+.big-part a {
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+/* ==================================================
+   CATEGORY MENU
+================================================== */
+
+.partof-big-part {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 100px;
+}
+
+.partof-big-part ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 0;
+    list-style: none;
+}
+
+.partof-big-part a {
+    padding: 10px;
+    background-color: #2c3e50;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+/* ==================================================
+   SECTION TITLES
+================================================== */
+
+.baner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+
+/* ==================================================
+   ALL PRODUCT CONTAINERS
+================================================== */
+
+.foods,
+.foods-two,
+.drinks,
+.drinks-two,
+.drinks-three {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+
+/* ==================================================
+   PRODUCT CARDS
+================================================== */
+
+.food,
+.food-two,
+.drink,
+.drink-two,
+.drink-three {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    transform: scale(1);
+    transition: transform 0.3s ease;
+}
+
+
+/* ==================================================
+   PRODUCT PRICE
+================================================== */
+
+.food p,
+.food-two p,
+.drink p,
+.drink-two p,
+.drink-three p {
+    padding: 8px;
+    background-color: green;
+    color: white;
+    border-radius: 20px;
+}
+
+
+/* ==================================================
+   PRODUCT BUTTONS
+================================================== */
+
+.food button,
+.food-two button,
+.drink button,
+.drink-two button,
+.drink-three button {
+    all: unset;
+    padding: 5px;
+    background-color: #2c3e50;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+/* ==================================================
+   ABOUT
+================================================== */
+
+.About {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #2c3e50;
+    border: 2px solid white;
+    border-radius: 20px;
+}
+
+.About h2,
+.About p {
+    color: white;
+}
+
+
+/* ==================================================
+   FOOTER
+================================================== */
+
+.end-nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #2c3e50;
+}
+
+.dark-mode .end-nav {
+    background-color: #2c3e50 !important; 
+    color: black !important;           
+}
+
+.end-section-img img {
+    border-radius: 50%;
+}
+
+.end-section-ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.end-section-ul ul {
+    color: white;
+    list-style: none;
+}
+
+.end-section-ul li {
+    color: white;
+}
+
+.dark-mode .end-section li {
+    color: black !important;
+}
+
+
+/* ==================================================
+   CART FLOATING BUTTON
+================================================== */
+
+#open-cart-btn {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    z-index: 1000;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 50px;
+    background-color: #e67e22;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(230, 126, 34, 0.4);
+}
+
+
+/* ==================================================
+   CART OVERLAY
+================================================== */
+
+.cart-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1001;
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+.cart-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* ==================================================
+   SIDE CART
+================================================== */
+
+.dark-mode .side-cart {
+    background-color: #333;
+    color: white;
+    border-left: 1px solid #555; 
+}
+
+.side-cart {
+    position: fixed;
+    top: 0;
+    right: -380px;
+    z-index: 1002;
+    width: 360px;
+    max-width: 90%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.2);
+    transition: right 0.3s ease;
+}
+
+.side-cart.active {
+    right: 0;
+}
+
+
+/* ==================================================
+   CART HEADER
+================================================== */
+
+.side-cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #2c3e50;
+    color: white;
+}
+
+.side-cart-header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.close-btn {
+    border: none;
+    background-color: transparent;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+/* ==================================================
+   CART BODY
+================================================== */
+
+.dark-mode .side-cart h2, 
+.dark-mode .side-cart p, 
+.dark-mode .side-cart strong {
+    color: white;
+}
+
+.side-cart-body {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.side-cart-body ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.side-cart-body li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    border-bottom: 1px solid #eee;
+    font-size: 0.95rem;
+    color: black;
+    transition: background-color 0.2s ease;
+}
+
+.dark-mode .side-cart-body li {
+    color: white;
+}
+
+.side-cart-body li:hover {
+    background-color: #f9f9f9;
+}
+
+
+/* ==================================================
+   CART PRODUCT INFO
+================================================== */
+
+.cart-item-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.cart-item-info strong {
+    font-size: 16px;
+}
+
+.cart-item-info span {
+    font-size: 14px;
+    color: #777;
+}
+
+
+/* ==================================================
+   CART CONTROLS
+================================================== */
+
+.cart-controls {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.quantity-btn {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2c3e50;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.quantity-btn:hover {
+    background-color: #34495e;
+}
+
+.quantity-number {
+    min-width: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* ==================================================
+   DELETE BUTTON
+================================================== */
+
+.delete-btn {
+    width: 32px;
+    height: 32px;
+    margin-left: 5px;
+    border: none;
+    border-radius: 6px;
+    background-color: #e74c3c;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
+
+
+/* ==================================================
+   CART FOOTER
+================================================== */
+
+.side-cart-footer {
+    padding: 20px;
+    margin-top: auto;
+    border-top: 2px solid #f0f0f0;
+    background-color: #fafafa;
+}
+
+.dark-mode .side-cart-footer {
+    background-color: #333;
+}
+
+.side-cart-footer p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #222;
+}
+
+.dark-mode .side-cart #total-price {
+    color: #2e7d32 !important; 
+}
+
+#total-price {
+    color: #2e7d32;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+
+/* ==================================================
+   PLACE ORDER BUTTON
+================================================== */
+
+.checkout-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background-color: #27ae60;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* ==================================================
+   NOTIFICATION
+================================================== */
+
+.notification {
+    position: fixed;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 99999; 
+    padding: 12px 24px;
+    background-color: #2ecc71;
+    color: #ffffff !important;   
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+.notification.show {
+    visibility: visible;
+    opacity: 1;
+    top: 40px; 
+}
+
+
+
+/* ==================================================
+   HOVER EFFECTS
+================================================== */
+
+#dark-mode-btn:hover {
+    background-color: #27ae60;
+}
+
+.big-part a:hover {
+    background-color: white;
+    color: black;
+}
+
+.partof-big-part a:hover {
+    background-color: #2ecc71;
+}
+
+.food:hover,
+.food-two:hover,
+.drink:hover,
+.drink-two:hover,
+.drink-three:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.food button:hover,
+.food-two button:hover,
+.drink button:hover,
+.drink-two button:hover,
+.drink-three button:hover {
+    background-color: #2ecc71;
+}
+
+.side-cart-body li:hover {
+    background-color: transparent !important;
+    color: inherit !important;
+    cursor: default !important;
+}
+
+
+
+/* ==================================================
+RESPONSIVE DESIGN
+MOBILE / TABLET
+================================================== */
+
+/* =========================
+TABLET
+768px
+========================= */
+
+@media (max-width: 768px) {
+/* ---------- NAVBAR ---------- */
+
+body > nav {
+    padding: 10px 20px;
+    gap: 15px;
+}
+
+.nav-left {
+    gap: 10px;
+}
+
+.logo img {
+    width: 65px;
+    height: auto;
+}
+
+#dark-mode-btn {
+    padding: 8px 10px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.nav-right ul {
+    gap: 12px;
+}
+
+.nav-right ul li a {
+    font-size: 14px;
+}
+
+
+/* ---------- HERO ---------- */
+
+.big-part {
+    height: 350px;
+    margin-bottom: 70px;
+    padding: 20px;
+}
+
+.big-part h1 {
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.big-part p {
+    max-width: 90%;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.big-part a {
+    padding: 10px 15px;
+}
+
+
+/* ---------- CATEGORY MENU ---------- */
+
+.partof-big-part {
+    margin-bottom: 70px;
+    padding: 0 15px;
+}
+
+.partof-big-part ul {
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.partof-big-part a {
+    display: inline-block;
+    padding: 9px 14px;
+}
+
+
+/* ---------- SECTION TITLES ---------- */
+
+.baner {
+    margin-bottom: 35px;
+    font-size: 25px;
+}
+
+
+/* ---------- PRODUCT CONTAINERS ---------- */
+
+.foods,
+.foods-two,
+.drinks,
+.drinks-two,
+.drinks-three {
+    justify-content: center;
+    gap: 20px;
+    padding: 0 15px;
+    margin-bottom: 40px;
+}
+
+
+/* ---------- PRODUCT CARDS ---------- */
+
+.food,
+.food-two,
+.drink,
+.drink-two,
+.drink-three {
+    width: 150px;
+    padding: 15px;
+}
+
+.food img,
+.food-two img,
+.drink img,
+.drink-two img,
+.drink-three img {
+    width: 104px;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ---------- PRODUCT BUTTONS ---------- */
+
+.food button,
+.food-two button,
+.drink button,
+.drink-two button,
+.drink-three button {
+    padding: 8px 10px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+
+/* ---------- HOVER ---------- */
+
+/* روی موبایل بزرگ شدن کارت‌ها باعث به‌هم‌ریختگی می‌شود */
+.food:hover,
+.food-two:hover,
+.drink:hover,
+.drink-two:hover,
+.drink-three:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+
+/* ---------- ABOUT ---------- */
+
+.About {
+    margin: 0 15px;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+.About h2 {
+    font-size: 25px;
+}
+
+.About p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* ---------- FOOTER ---------- */
+
+.end-nav {
+    padding: 30px 20px;
+    gap: 25px;
+}
+
+.end-section-img img {
+    width: 70px;
+    height: auto;
+}
+
+.end-section-ul {
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.end-section-ul ul {
+    padding: 0;
+    text-align: center;
+}
+
+
+/* ---------- CART BUTTON ---------- */
+
+#open-cart-btn {
+    top: auto;
+    right: 15px;
+    bottom: 15px;
+
+    padding: 10px 16px;
+    font-size: 1rem;
+}
+
+
+/* ---------- SIDE CART ---------- */
+
+.side-cart {
+    width: 360px;
+    max-width: 90vw;
+}
+}
+
+/* ==================================================
+MOBILE
+تا عرض 480px
+================================================== */
+
+@media (max-width: 480px) {
+
+/* ---------- NAVBAR ---------- */
+
+body > nav {
+    flex-direction: column;
+    padding: 12px 15px;
+    gap: 12px;
+}
+
+.nav-left {
+    width: 100%;
+    justify-content: center;
+}
+
+.nav-right {
+    width: 100%;
+}
+
+.nav-right ul {
+    width: 100%;
+    justify-content: center;
+    gap: 10px;
+}
+
+.nav-right ul li a {
+    font-size: 13px;
+}
+
+
+/* ---------- HERO ---------- */
+
+.big-part {
+    height: 330px;
+    margin-bottom: 55px;
+    padding: 15px;
+}
+
+.big-part h1 {
+    font-size: 26px;
+}
+
+.big-part p {
+    max-width: 95%;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.big-part a {
+    padding: 9px 14px;
+    font-size: 14px;
+}
+
+
+/* ---------- CATEGORY MENU ---------- */
+
+.partof-big-part {
+    margin-bottom: 55px;
+    padding: 0 10px;
+}
+
+.partof-big-part ul {
+    gap: 12px;
+}
+
+.partof-big-part a {
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+
+/* ---------- TITLES ---------- */
+
+.baner {
+    margin-bottom: 30px;
+    font-size: 23px;
+}
+
+
+/* ---------- PRODUCTS ---------- */
+
+.foods,
+.foods-two,
+.drinks,
+.drinks-two,
+.drinks-three {
+    gap: 15px;
+    padding: 0 10px;
+}
+
+
+/* ---------- CARDS ---------- */
+
+.food,
+.food-two,
+.drink,
+.drink-two,
+.drink-three {
+    width: 135px;
+    padding: 12px;
+    border-radius: 15px;
+}
+
+.food img,
+.food-two img,
+.drink img,
+.drink-two img,
+.drink-three img {
+    width: 100px;
+}
+
+
+/* ---------- PRICE ---------- */
+
+.food p,
+.food-two p,
+.drink p,
+.drink-two p,
+.drink-three p {
+    margin: 8px 0;
+    padding: 6px 10px;
+    font-size: 14px;
+}
+
+
+/* ---------- BUTTON ---------- */
+
+.food button,
+.food-two button,
+.drink button,
+.drink-two button,
+.drink-three button {
+    padding: 7px 9px;
+    font-size: 12px;
+}
+
+
+/* ---------- ABOUT ---------- */
+
+.About {
+    margin: 0 10px;
+    padding: 20px 15px;
+}
+
+.About h2 {
+    font-size: 22px;
+}
+
+.About p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ---------- FOOTER ---------- */
+
+.end-nav {
+    flex-direction: column;
+    padding: 25px 15px;
+    gap: 20px;
+}
+
+.end-section-ul {
+    width: 100%;
+    justify-content: space-around;
+    gap: 15px;
+}
+
+.end-section-ul ul {
+    margin: 0;
+    padding: 0;
+}
+
+.end-section-ul h3 {
+    font-size: 16px;
+}
+
+.end-section-ul li,
+.end-section-ul a {
+    font-size: 13px;
+}
+
+
+/* ---------- CART ---------- */
+
+#open-cart-btn {
+    right: 12px;
+    bottom: 12px;
+    padding: 9px 14px;
+    font-size: 0.9rem;
+}
+
+.side-cart {
+    width: 100%;
+    max-width: 100%;
+}
+
+.side-cart-header {
+    padding: 15px;
+}
+
+.side-cart-body {
+    padding: 15px;
+}
+
+.side-cart-footer {
+    padding: 15px;
+}
+
+
+/* ---------- NOTIFICATION ---------- */
+
+.notification {
+    width: calc(100% - 30px);
+    max-width: 400px;
+    text-align: center;
+    padding: 10px 15px;
+    font-size: 13px;
+}
+}
